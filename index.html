@@ -58,6 +58,12 @@ nav .btn{padding:11px 18px;color:#fff}
 .project p{font-size:15px;line-height:1.6;color:var(--body)}
 .project .stack{font-size:13px;color:var(--muted)}
 
+.project.feature{flex-basis:100%}
+.shot{display:block;background:#1B2537;border-bottom:1px solid var(--line)}
+.shot img,.thumbs img{display:block;width:100%;height:auto}
+.thumbs{display:flex;flex-wrap:wrap;gap:12px;padding-top:8px}
+.thumbs a{flex:1 1 260px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.note{font-size:13px!important;color:var(--muted)!important}
 .service{flex:1 1 300px;padding:28px;display:flex;flex-direction:column;gap:10px}
 .service h3{font-size:20px;font-weight:700}
 .service p{font-size:15px;line-height:1.6;color:var(--body)}
@@ -149,8 +155,19 @@ footer{padding:16px 32px 40px;font-size:14px;color:var(--muted);text-align:cente
 <article class="card project wide">
 <div class="body"><span class="tag">AI workflows</span><h3>Custom Claude skills</h3><p>Reusable checking instructions so a whole team verifies invoices the same way, with exceptions flagged automatically.</p></div>
 </article>
-<article class="card project wide">
-<div class="body"><span class="tag wip">In progress</span><h3>Arri, the arrivals bot</h3><p>A Mac and Windows bot that checks a tracking sheet against cloud files and email, then writes status notes.</p></div>
+<article class="card project feature">
+<a class="shot" href="arri-run.jpg" target="_blank" rel="noopener"><img src="arri-run.jpg" alt="Arri bot run screen: what to check, run steps and results summary" loading="lazy"></a>
+<div class="body">
+<span class="tag">Desktop app · Logistics</span>
+<h3>Arri, the air cargo arrivals bot</h3>
+<p>A macOS and Windows bot that reads the FedEx Arrivals sheet, finds unprocessed splits, checks Werkbriefs in Zoho WorkDrive, IVA permits in Proton Mail and open issues in Ship2Aruba, then writes notes and prepares Zoho Cliq messages for the team to approve.</p>
+<p class="stack">Desktop app · Google Sheets API · Zoho WorkDrive · Proton Mail · Zoho Cliq</p>
+<div class="thumbs">
+<a href="arri-results.jpg" target="_blank" rel="noopener"><img src="arri-results.jpg" alt="Arri results screen with team messages ready for approval" loading="lazy"></a>
+<a href="arri-tracking.jpg" target="_blank" rel="noopener"><img src="arri-tracking.jpg" alt="Arri tracking list with issues per client" loading="lazy"></a>
+</div>
+<p class="note">Client and tracking details are blurred for privacy.</p>
+</div>
 </article>
 </div>
 </section>
