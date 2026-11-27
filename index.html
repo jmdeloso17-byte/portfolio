@@ -3,239 +3,207 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jezza Mae Deloso – AI Automation & Web Apps</title>
-<meta name="description" content="Jezza Mae Deloso builds automations, web apps and Claude AI workflows for real operations, and leads the remote team that uses them.">
+<title>Jezza Mae Deloso – Automation Specialist</title>
+<meta name="description" content="Jezza Mae Deloso is an automation specialist and remote team lead who builds web apps, scripts and Claude AI workflows that save teams hours every week.">
+<meta property="og:title" content="Jezza Mae Deloso – Automation Specialist">
+<meta property="og:description" content="I automate the work your team is tired of doing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F6F6F2;--ink:#16181D;--body:#3D4250;--muted:#5A606C;--line:#E2E2DC;--accent:#0B5F7A;--accent-dark:#083F52;--tint:#E3ECEF}
+:root{--bg:#F7F7FB;--ink:#1E1B3A;--body:#4A4766;--muted:#67648A;--line:#E8E7F3;--accent:#4338CA;--accent-dark:#3730A3;--soft:#EEF0FF}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}a:hover{color:var(--accent-dark)}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
-p{margin:0}
-.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
-.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.btn{display:inline-block;text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:600;font-size:16px;border:1.5px solid transparent;transition:background .15s,color .15s}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.btn{display:inline-block;text-decoration:none;padding:15px 26px;border-radius:12px;font-weight:600;border:1px solid transparent;transition:background .15s,color .15s,border-color .15s}
 .btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent-dark);color:#fff}
-.btn-outline{border-color:var(--ink);color:var(--ink)}.btn-outline:hover{background:var(--ink);color:#fff}
+.btn-light{background:#fff;border-color:#DCDBEE;color:var(--ink)}.btn-light:hover{border-color:var(--accent);color:var(--accent)}
+.section-title{font-size:clamp(28px,4vw,36px);font-weight:800;letter-spacing:-.02em;text-align:center}
+.section-sub{font-size:17px;color:var(--body);text-align:center}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px}
 
-header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(246,246,242,.92);backdrop-filter:blur(8px);z-index:10}
-header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
-.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.logo{font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px;font-weight:500}
 nav a{color:var(--body);text-decoration:none}nav a:hover{color:var(--ink)}
-nav .hire{background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-weight:500}nav .hire:hover{color:#fff;background:#000}
+nav .btn{padding:11px 18px;color:#fff}
 
-.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:96px;padding-bottom:80px}
-.hero-text{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:24px}
-.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.05;letter-spacing:-.02em}
-.hero p.lead{font-size:19px;line-height:1.6;color:var(--body);max-width:620px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;padding-top:8px}
-.hero-art{flex:1 1 300px;display:flex;justify-content:center}
-.monogram{width:300px;height:340px;border-radius:24px;background:var(--tint);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
-.monogram span{font-family:'Space Grotesk',sans-serif;font-size:120px;font-weight:700;color:var(--accent);line-height:1}
-.monogram small{font-size:14px;color:#4A5A63}
+.hero{max-width:860px;margin:0 auto;padding:72px 32px 64px;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.avatar{width:112px;height:112px;border-radius:999px;background:#E0E0F7;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:44px;font-weight:800}
+.badge{background:#E8F7EF;color:#17643F;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+.hero p{font-size:19px;line-height:1.65;color:var(--body);max-width:640px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding-top:8px}
 
-.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stats .wrap{display:flex;flex-wrap:wrap;gap:32px;padding-top:40px;padding-bottom:40px}
-.stat{flex:1 1 200px;display:flex;flex-direction:column;gap:6px}
-.stat b{font-family:'Space Grotesk',sans-serif;font-size:40px}
-.stat span{font-size:15px;color:#4A505C;line-height:1.5}
+.stats{padding-bottom:72px}
+.stats .card{padding:32px;display:flex;flex-wrap:wrap;gap:24px;text-align:center}
+.stat{flex:1 1 200px;display:flex;flex-direction:column;gap:4px}
+.stat b{font-size:36px;font-weight:800;color:var(--accent)}
+.stat span{font-size:14px;color:var(--body)}
 
-section.block{padding-top:96px;padding-bottom:40px}
-.head{display:flex;flex-direction:column;gap:12px;max-width:680px;margin-bottom:40px}
-.head h2{font-size:clamp(32px,4.5vw,44px);line-height:1.1;letter-spacing:-.01em}
-.head p{font-size:17px;line-height:1.6;color:var(--body)}
+.block{padding-top:24px;padding-bottom:72px;display:flex;flex-direction:column;gap:32px}
+.head{display:flex;flex-direction:column;gap:8px;align-items:center}
+.grid{display:flex;flex-wrap:wrap;gap:24px}
+.project{flex:1 1 320px;min-width:0;overflow:hidden;display:flex;flex-direction:column}
+.project.wide{flex-basis:480px}
+.banner{height:180px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;letter-spacing:-.02em}
+.b1{background:#E7E8FB;color:#3F3D73}.b2{background:#FBEBDD;color:#6B4A2E}.b3{background:#DDF3EC;color:#22574A}
+.project .body{padding:24px;display:flex;flex-direction:column;gap:8px}
+.tag{font-size:13px;font-weight:600;color:var(--accent)}.tag.wip{color:#9A5B0B}
+.project h3{font-size:21px;font-weight:700}
+.project p{font-size:15px;line-height:1.6;color:var(--body)}
+.project .stack{font-size:13px;color:var(--muted)}
 
-.cards{display:flex;flex-wrap:wrap;gap:24px}
-.card{flex:1 1 340px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card.big{flex-basis:540px}
-.card .banner{height:180px;display:flex;align-items:flex-end;padding:24px;font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:600}
-.banner.teal{background:var(--tint);color:#2E4A55}
-.banner.sand{background:#E8E6DE;color:#5A5648}
-.card .body{padding:28px;display:flex;flex-direction:column;gap:12px}
-.tag{font-size:13px;font-weight:600;color:var(--accent)}
-.card h3{font-size:24px}
-.card p{font-size:16px;line-height:1.6;color:var(--body)}
-.card .stack{font-size:14px;color:var(--muted)}
+.service{flex:1 1 300px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.service h3{font-size:20px;font-weight:700}
+.service p{font-size:15px;line-height:1.6;color:var(--body)}
 
-.services{display:flex;flex-wrap:wrap;gap:32px}
-.service{flex:1 1 300px;border-top:3px solid var(--accent);padding-top:24px;display:flex;flex-direction:column;gap:12px}
-.service h3{font-size:22px}
-.service p{font-size:16px;line-height:1.6;color:var(--body)}
+.process{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process .wrap{padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:32px}
+.step{flex:1 1 280px;display:flex;flex-direction:column;gap:10px}
+.step .num{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:20px;font-weight:700}
+.step p{font-size:15px;line-height:1.6;color:var(--body)}
 
-.exp{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
-.exp .wrap{display:flex;flex-wrap:wrap;gap:56px;padding-top:88px;padding-bottom:88px}
-.exp-intro{flex:1 1 300px;display:flex;flex-direction:column;gap:12px}
-.exp-intro h2{font-size:clamp(32px,4.5vw,44px);line-height:1.1}
-.exp-intro p{font-size:16px;line-height:1.6;color:var(--body)}
-.timeline{flex:999 1 560px;min-width:0}
-.job{display:flex;flex-wrap:wrap;gap:8px 24px;padding:24px 0;border-bottom:1px solid var(--line)}
-.job:last-child{border-bottom:0}
-.job .when{flex:0 0 180px;font-size:14px;color:var(--muted)}
-.job .what{flex:1 1 320px;display:flex;flex-direction:column;gap:6px}
-.job strong{font-size:18px}
-.job span.d{font-size:15px;line-height:1.6;color:var(--body)}
+.exp{padding-top:72px}
+.jobs{max-width:860px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.job{border-radius:16px;padding:24px;display:flex;flex-wrap:wrap;gap:6px 24px}
+.job .when{flex:0 0 160px;font-size:14px;font-weight:600;color:var(--accent)}
+.job .what{flex:1 1 320px}
+.job strong{font-size:17px}
+.job p{margin-top:6px;font-size:15px;line-height:1.6;color:var(--body)}
+.edu{margin-top:8px;font-size:15px;color:var(--body);text-align:center}
 
-.tools{display:flex;flex-wrap:wrap;gap:10px}
-.tools span{background:#fff;border:1px solid #DCDCD5;border-radius:999px;padding:10px 18px;font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:900px;margin:0 auto}
+.tools span{background:#fff;border:1px solid #E0DFF0;border-radius:999px;padding:9px 16px;font-size:14px}
 
-footer{background:var(--ink);color:var(--bg);margin-top:72px}
-.contact{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between;padding-top:96px;padding-bottom:96px}
-.contact-text{flex:999 1 520px;display:flex;flex-direction:column;gap:16px}
-.contact h2{font-size:clamp(34px,5vw,52px);line-height:1.05}
-.contact p{font-size:18px;line-height:1.6;color:#C9CCD3}
-.contact-links{flex:1 1 300px;display:flex;flex-direction:column;gap:14px}
-.contact-links a{text-align:center;text-decoration:none;padding:15px 24px;border-radius:999px;font-weight:600;border:1.5px solid var(--bg);word-break:break-all}
-.contact-links .light{background:var(--bg);color:var(--ink)}
-.contact-links .ghost{color:var(--bg)}.contact-links .ghost:hover{background:var(--bg);color:var(--ink)}
-.copy{border-top:1px solid #2E323B;padding-top:24px;padding-bottom:40px;font-size:14px;color:#A3A8B2}
+.contact{padding-top:56px;padding-bottom:40px}
+.contact .box{background:var(--accent);color:#fff;border-radius:28px;padding:56px 32px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.contact h2{font-size:clamp(28px,4.5vw,40px);font-weight:800;letter-spacing:-.02em}
+.contact p{font-size:17px;color:#E0E0FB}
+.contact .btn-white{background:#fff;color:var(--accent-dark);font-weight:700}
+.contact .btn-outline{border:1.5px solid #fff;color:#fff;font-weight:700}.contact .btn-outline:hover{background:#fff;color:var(--accent-dark)}
+footer{padding:16px 32px 40px;font-size:14px;color:var(--muted);text-align:center}
 
-@media (max-width:640px){.wrap{padding:0 20px}.hero{padding-top:56px}nav{gap:16px}.monogram{width:100%;height:220px}.monogram span{font-size:88px}}
+@media (max-width:640px){.wrap{padding:0 20px}.hero{padding:48px 20px 48px}nav{gap:16px}.job .when{flex-basis:100%}}
 </style>
 </head>
 <body>
 
 <header>
 <div class="wrap">
-<a class="logo" href="#top">Jezza Mae Deloso</a>
+<a class="logo" href="#top">Jezza<span>.</span></a>
 <nav>
 <a href="#work">Work</a>
 <a href="#services">Services</a>
+<a href="#process">How I work</a>
 <a href="#experience">Experience</a>
-<a class="hire" href="#contact">Hire me</a>
+<a class="btn btn-primary" href="#contact">Get in touch</a>
 </nav>
 </div>
 </header>
 
 <main id="top">
-<section class="wrap hero">
-<div class="hero-text">
-<p class="eyebrow">AI automation · Web apps · Remote team lead</p>
-<h1>I turn slow, manual work into systems that run themselves.</h1>
-<p class="lead">I build automations, web apps and Claude AI workflows for real operations, and I lead the remote team that uses them. Based in Butuan City, Philippines, working with teams worldwide.</p>
-<div class="cta">
+<section class="hero">
+<div class="avatar" aria-hidden="true">J</div>
+<span class="badge">● Available for remote &amp; part-time work</span>
+<h1>Hi, I'm Jezza. I automate the work your team is tired of doing.</h1>
+<p>Automation specialist and remote team lead from Butuan City, Philippines. I build web apps, scripts and Claude AI workflows that save hours every week.</p>
+<div class="actions">
 <a class="btn btn-primary" href="#work">See my work</a>
-<a class="btn btn-outline" href="#contact">Get in touch</a>
-</div>
-</div>
-<div class="hero-art" aria-hidden="true">
-<div class="monogram"><span>JD</span><small>Automation · AI · Operations</small></div>
+<a class="btn btn-light" href="#contact">Get in touch</a>
 </div>
 </section>
 
-<section class="stats">
-<div class="wrap">
-<div class="stat"><b>6,000+</b><span>packages processed monthly through systems I lead</span></div>
-<div class="stat"><b>72%</b><span>better on-time completion from a tracker I built</span></div>
-<div class="stat"><b>30+</b><span>applicants screened for my remote team</span></div>
-<div class="stat"><b>10 yrs</b><span>in operations and administration</span></div>
+<section class="wrap stats">
+<div class="card">
+<div class="stat"><b>6,000+</b><span>packages processed monthly</span></div>
+<div class="stat"><b>72%</b><span>better on-time completion</span></div>
+<div class="stat"><b>30+</b><span>applicants screened</span></div>
+<div class="stat"><b>10 yrs</b><span>in operations</span></div>
 </div>
 </section>
 
 <section id="work" class="wrap block">
 <div class="head">
-<p class="eyebrow">Selected work</p>
-<h2>Systems in daily use</h2>
-<p>Each one started as a repetitive task someone did by hand.</p>
+<h2 class="section-title">Things I've built</h2>
+<p class="section-sub">Each one started as a task someone did by hand.</p>
 </div>
-<div class="cards">
-<article class="card big">
-<div class="banner teal">Grado</div>
-<div class="body">
-<span class="tag">Web app · Education</span>
-<h3>Grado</h3>
-<p>Teachers enter grades once and get finished DepEd forms: class records, SF2, SF9/SF10 and reports. Learner lists load straight from an uploaded SF1.</p>
-<p class="stack">Next.js · Postgres · Railway · Claude Code</p>
-</div>
+<div class="grid">
+<article class="card project">
+<div class="banner b1">Grado</div>
+<div class="body"><span class="tag">Web app · Education</span><h3>Grado</h3><p>Teachers enter grades once and get class records, SF2, SF9/SF10 and reports automatically.</p><p class="stack">Next.js · Postgres · Railway</p></div>
 </article>
-<article class="card big">
-<div class="banner sand">Air Cargo Processing</div>
-<div class="body">
-<span class="tag">Web app · Logistics</span>
-<h3>Air Cargo Processing</h3>
-<p>Checks cargo invoices against manifests, assigns tariff codes and generates customs-ready PDFs, spreadsheets and XML. Used daily by a processing team.</p>
-<p class="stack">JavaScript · Admin/User roles · Zoho WorkDrive</p>
-</div>
+<article class="card project">
+<div class="banner b2">Air Cargo</div>
+<div class="body"><span class="tag">Web app · Logistics</span><h3>Air Cargo Processing</h3><p>Checks invoices against manifests and generates customs-ready documents. Used daily by a team.</p><p class="stack">JavaScript · Zoho WorkDrive</p></div>
 </article>
-<article class="card">
-<div class="body">
-<span class="tag">Automation</span>
-<h3>Email-to-Sheets processor</h3>
-<p>Reads shipment emails, pulls data from PDF and Excel attachments, updates Sheets and manifests, and files everything into organized cloud folders.</p>
-<p class="stack">Google Apps Script · Gmail · Sheets</p>
-</div>
+<article class="card project">
+<div class="banner b3">Email → Sheets</div>
+<div class="body"><span class="tag">Automation</span><h3>Email-to-Sheets</h3><p>Reads shipment emails, extracts PDF and Excel data, and files it into Sheets and cloud folders.</p><p class="stack">Google Apps Script · Gmail</p></div>
 </article>
-<article class="card">
-<div class="body">
-<span class="tag">AI workflows</span>
-<h3>Custom Claude skills</h3>
-<p>Reusable checking instructions that let my whole team verify invoices the same way, with exceptions flagged automatically.</p>
-<p class="stack">Claude skills · Projects · Prompt design</p>
-</div>
+<article class="card project wide">
+<div class="body"><span class="tag">AI workflows</span><h3>Custom Claude skills</h3><p>Reusable checking instructions so a whole team verifies invoices the same way, with exceptions flagged automatically.</p></div>
 </article>
-<article class="card">
-<div class="body">
-<span class="tag">In progress</span>
-<h3>Arri, the arrivals bot</h3>
-<p>A Mac and Windows bot that checks a shared tracking sheet against cloud files and email, then writes status notes for the team.</p>
-<p class="stack">Desktop app · Sheets API · Scheduling</p>
-</div>
+<article class="card project wide">
+<div class="body"><span class="tag wip">In progress</span><h3>Arri, the arrivals bot</h3><p>A Mac and Windows bot that checks a tracking sheet against cloud files and email, then writes status notes.</p></div>
 </article>
 </div>
 </section>
 
 <section id="services" class="wrap block">
-<div class="head">
-<p class="eyebrow">What I can do for you</p>
-<h2>Services</h2>
-</div>
-<div class="services">
-<div class="service"><h3>AI &amp; workflow automation</h3><p>Claude workflows, prompts and scripts that remove copy-paste work from email, sheets and documents.</p></div>
-<div class="service"><h3>Custom web apps</h3><p>Internal tools and small business apps, built, deployed and documented so your team can run them.</p></div>
-<div class="service"><h3>Remote team operations</h3><p>Screening, training and onboarding VAs, plus the SOPs and trackers that keep a remote team on target.</p></div>
+<h2 class="section-title">What I can help with</h2>
+<div class="grid">
+<div class="card service"><h3>AI &amp; workflow automation</h3><p>Claude workflows, prompts and scripts that remove copy-paste work from email, sheets and documents.</p></div>
+<div class="card service"><h3>Custom web apps</h3><p>Internal tools and small business apps, built, deployed and documented so your team can run them.</p></div>
+<div class="card service"><h3>Remote team operations</h3><p>Screening, training and onboarding VAs, plus SOPs and trackers that keep a team on target.</p></div>
 </div>
 </section>
 
-<section id="experience" class="exp">
+<section id="process" class="process">
 <div class="wrap">
-<div class="exp-intro">
-<p class="eyebrow">Experience</p>
-<h2>10 years making operations run</h2>
-<p>BS Information Technology, ACLC College of Butuan.</p>
-</div>
-<div class="timeline">
-<div class="job"><span class="when">Apr 2023 – Present</span><div class="what"><strong>Team Lead · Ship2Aruba</strong><span class="d">Lead Amazon, Air and Ocean Cargo processing. Screen, train and onboard the VA team, and build the tools it runs on.</span></div></div>
-<div class="job"><span class="when">Oct 2017 – Jun 2024</span><div class="what"><strong>Administrative Assistant → Administrative Officer · DepEd</strong><span class="d">Reviewed 40+ teacher applications, kept school accounts and cut supply shortages by up to 40%.</span></div></div>
-<div class="job"><span class="when">Jun 2016 – Aug 2017</span><div class="what"><strong>Computer Operator · DPWH</strong><span class="d">Built a task tracker for 15 engineers that improved on-time completion by 72%.</span></div></div>
+<h2 class="section-title">How I work</h2>
+<div class="grid">
+<div class="step"><span class="num">1</span><h3>Understand the task</h3><p>I learn exactly how your team does it today and where time is lost.</p></div>
+<div class="step"><span class="num">2</span><h3>Build and test</h3><p>I build the tool, test it on real cases and fix what breaks before launch.</p></div>
+<div class="step"><span class="num">3</span><h3>Train and document</h3><p>Your team gets a simple guide and training, so the system keeps running.</p></div>
 </div>
 </div>
 </section>
 
-<section class="wrap block">
-<div class="head"><p class="eyebrow">Toolkit</p></div>
+<section id="experience" class="wrap block exp">
+<h2 class="section-title">Experience</h2>
+<div class="jobs">
+<div class="card job"><span class="when">Apr 2023 – Present</span><div class="what"><strong>Team Lead · Ship2Aruba</strong><p>Lead cargo processing for 6,000+ packages a month at 100% compliance. Screen, train and onboard the VA team, and build its tools.</p></div></div>
+<div class="card job"><span class="when">Oct 2017 – Jun 2024</span><div class="what"><strong>Admin Assistant → Admin Officer · DepEd</strong><p>Reviewed 40+ teacher applications, kept school accounts and cut supply shortages by up to 40%.</p></div></div>
+<div class="card job"><span class="when">Jun 2016 – Aug 2017</span><div class="what"><strong>Computer Operator · DPWH</strong><p>Built a task tracker for 15 engineers that improved on-time completion by 72%.</p></div></div>
+<p class="edu">BS Information Technology · ACLC College of Butuan</p>
+</div>
+</section>
+
+<section class="wrap block" style="padding-top:0">
+<h2 class="section-title" style="font-size:24px">Toolkit</h2>
 <div class="tools">
 <span>Claude &amp; Claude Code</span><span>ChatGPT</span><span>JavaScript</span><span>Next.js</span><span>Google Apps Script</span><span>HTML / CSS</span><span>Postgres</span><span>Railway &amp; Vercel</span><span>Google Workspace</span><span>Slack · Zoom · Teams</span><span>Canva · CapCut</span>
 </div>
 </section>
+
+<section id="contact" class="wrap contact">
+<div class="box">
+<h2>Let's save your team some hours.</h2>
+<p>Tell me about the task. I reply within 24 hours.</p>
+<div class="actions">
+<a class="btn btn-white" href="mailto:jezzamae123.charvet@gmail.com">Email me</a>
+<a class="btn btn-outline" href="https://www.linkedin.com/in/jessa-mae-deloso" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+</section>
 </main>
 
-<footer id="contact">
-<div class="wrap contact">
-<div class="contact-text">
-<h2>Have a task your team does by hand every day?</h2>
-<p>Tell me about it. I'll reply within 24 hours with how I'd automate it.</p>
-</div>
-<div class="contact-links">
-<a class="light" href="mailto:jezzamae123.charvet@gmail.com">jezzamae123.charvet@gmail.com</a>
-<a class="ghost" href="https://www.linkedin.com/in/jessa-mae-deloso" target="_blank" rel="noopener">LinkedIn</a>
-</div>
-</div>
-<div class="wrap copy">© 2026 Jezza Mae Deloso · Butuan City, Philippines</div>
-</footer>
+<footer>© 2026 Jezza Mae Deloso · Butuan City, Philippines</footer>
 
 </body>
 </html>
